@@ -1,0 +1,58 @@
+# Environment variables — never commit real secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Ruff / linter cache
+.ruff_cache/
+
+# GenesisOS runtime state — generated at runtime, not source
+state/run_log.jsonl
+state/specs/
+state/escalations/
+state/screenshots/
+state/showrunner_assets.json
+state/discord_approval_response.json
+
+# Evaluation results — timestamped, regenerated per run
+evaluation/results/
+
+# Generated assets (logos, hero images, promo videos)
+state/assets/
+
+# SSH keys — never commit
+*.pem
+*.key
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Docker
+*.log
+
+# Node (only relevant if discord.py or frontend tooling pulls in node_modules)
+node_modules/

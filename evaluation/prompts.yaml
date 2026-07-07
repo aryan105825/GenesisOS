@@ -1,0 +1,16 @@
+# evaluation/prompts.yaml
+# Canonical benchmark prompts for GenesisOS evaluation runs.
+# Wording must not be altered -- these are the fixed benchmark inputs.
+
+prompts:
+  - id: crm-tool-for-freelancers
+    prompt: "CRM tool for freelancers"
+    category: productivity
+
+  - id: daily-habit-tracker-with-streaks
+    prompt: "daily habit tracker with streaks"
+    category: lifestyle
+
+  - id: saas-dashboard-real-estate-arbitrage-dubai
+    prompt: "SaaS dashboard for tracking real estate arbitrage in Dubai"
+    category: fintech

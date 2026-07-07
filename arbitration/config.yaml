@@ -1,0 +1,9 @@
+# arbitration/config.yaml
+# Single source of truth for arbitration scoring weights and thresholds.
+# arbitration/score_fix.py MUST load these values from this file — never hardcode weights elsewhere.
+
+w1: 0.4              # weight applied to complexity_delta (radon-derived complexity change from the diff)
+w2: 0.4               # weight applied to lint_severity_score (weighted count of QA/linter findings by severity)
+w3: 0.0001              # weight applied to latency overage in ms (observed_latency_ms - latency_budget_ms, floored at 0)
+threshold: 1.0          # composite score strictly below this value results in commit; at or above results in escalation
+latency_budget_ms: 2000 # target max latency in ms; must match LATENCY_BUDGET_MS env var default
